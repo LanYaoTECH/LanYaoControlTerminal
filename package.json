@@ -1,0 +1,33 @@
+{
+  "name": "lanyao-terminal",
+  "version": "1.0.0",
+  "description": "澜鳐控制终端 - 基于 Vue 的物联网设备控制平台",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config build/vite.config.ts",
+    "build": "vue-tsc && vite build --config build/vite.config.ts",
+    "preview": "vite preview --config build/vite.config.ts"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "@arco-design/web-vue": "^2.55.0",
+    "pinia": "^2.1.7",
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "eslint": "^9.0.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.0",
+    "vue-tsc": "^2.0.6"
+  },
+  "keywords": [
+    "vue",
+    "iot",
+    "terminal"
+  ],
+  "author": "",
+  "license": "MIT"
+}
